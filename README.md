@@ -1,6 +1,6 @@
 # Event Registration + Transfer Verification (Survey + SQLite)
 
-이 프로젝트는 아래 흐름을 최소 기능으로 구현합니다.
+이 프로젝트는 아래 흐름을 최소 기능으로 구현합니다. (for 준섭)
 
 1. 응답자가 설문을 제출한다.
 2. 설문 제출 이벤트(`survey.submitted`)가 발생한다.
